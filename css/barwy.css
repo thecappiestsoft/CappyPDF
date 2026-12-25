@@ -1,0 +1,3 @@
+/* CappyPDF – własny kolor aplikacji, nakładany na wspólne układy. Kontrast tekstu co najmniej 4,5:1. © 2026 CappySoft.pl, licencja MIT */
+:root{--ac:#9d174d;--on:#ffffff;--za:#fce7f3;--bg:#fbf5f8;--pn:#ffffff;--tx:#2b1a22;--mu:#6d5260;--ln:#e8d5de;--sl:#f0e3e9;--hv:#f9e9f0;--er:#b3201f;--ko:#92717f;--tlo:#fae9f1;--rab:#ebc8d8;--woda:#f8d7e5;--woda2:#eba9c6;--sel:#9d174d1a;--slup:#eba9c699}
+:root[data-motyw=ciemny]{--ac:#f9a8d4;--on:#4a0722;--za:#4f1f37;--bg:#1b1418;--pn:#251c21;--tx:#f7eaf0;--mu:#ceb6c2;--ln:#4a3841;--sl:#34272e;--hv:#3a2932;--er:#ff9a94;--ko:#a0838f;--tlo:#160f13;--rab:#4a3440;--woda:#3b1b2b;--woda2:#6b2f4c;--sel:#f9a8d41c;--slup:#6b2f4c99}
