@@ -1,5 +1,7 @@
 # CappyPDF
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPDF na CappySoft.pl](https://cappysoft.pl/2026/12/26/cappypdf/)
+
 Łączenie, dzielenie, obracanie i układanie stron PDF w przeglądarce. Działa bez internetu, bez konta i bez instalacji. Pliki czyta tylko otwarta karta przeglądarki, nic nie trafia na serwer.
 
 **Aplikacja:** https://app.cappysoft.pl/CappyPDF/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
