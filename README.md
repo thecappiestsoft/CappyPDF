@@ -2,7 +2,7 @@
 
 Łączenie, dzielenie, obracanie i układanie stron PDF w przeglądarce. Działa bez internetu, bez konta i bez instalacji. Pliki czyta tylko otwarta karta przeglądarki, nic nie trafia na serwer.
 
-> **Wersja lokalna, jeszcze nieopublikowana.**
+**Aplikacja:** https://app.cappysoft.pl/CappyPDF/ · **Cały zbiór:** https://app.cappysoft.pl/CappyOffice/
 
 ## Co potrafi
 
@@ -47,6 +47,6 @@ Pliki `js/ikony.js`, `js/uklady.js`, `js/rama.js` i `css/uklady.css`, `css/rama.
 
 ## English
 
-Merge, split, rotate and arrange PDF pages in your browser, offline and with no account. Files never leave your computer. Pages are copied as they are, so text stays text and pictures keep their quality. Encrypted files are not supported, and cropping only hides content. Local version, not published yet.
+Merge, split, rotate and arrange PDF pages in your browser, offline and with no account. Files never leave your computer. Pages are copied as they are, so text stays text and pictures keep their quality. Encrypted files are not supported, and cropping only hides content.
 
 © 2026 CappySoft.pl · Licencja MIT
