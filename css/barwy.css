@@ -1,3 +1,4 @@
 /* CappyPDF – własny kolor aplikacji, nakładany na wspólne układy. Kontrast tekstu co najmniej 4,5:1. © 2026 CappySoft.pl, licencja MIT */
-:root{--ac:#9d174d;--on:#ffffff;--za:#fce7f3;--bg:#fbf5f8;--pn:#ffffff;--tx:#2b1a22;--mu:#6d5260;--ln:#e8d5de;--sl:#f0e3e9;--hv:#f9e9f0;--er:#b3201f;--ko:#92717f;--tlo:#fae9f1;--rab:#ebc8d8;--woda:#f8d7e5;--woda2:#eba9c6;--sel:#9d174d1a;--slup:#eba9c699}
-:root[data-motyw=ciemny]{--ac:#f9a8d4;--on:#4a0722;--za:#4f1f37;--bg:#1b1418;--pn:#251c21;--tx:#f7eaf0;--mu:#ceb6c2;--ln:#4a3841;--sl:#34272e;--hv:#3a2932;--er:#ff9a94;--ko:#a0838f;--tlo:#160f13;--rab:#4a3440;--woda:#3b1b2b;--woda2:#6b2f4c;--sel:#f9a8d41c;--slup:#6b2f4c99}
+:root{--ac:#96132a;--on:#ffffff;--za:#f2e4da;--bg:#f9f7f5;--pn:#ffffff;--tx:#271d1b;--mu:#63534f;--ln:#e2d9d5;--sl:#ece6e3;--hv:#f4ece9;--er:#b3201f;--ko:#89766f;--tlo:#f3eeea;--rab:#ddd1c6;--woda:#e9dfd5;--woda2:#ab4a3f;--sel:#96132a1a;--slup:#ab4a3f66}
+:root[data-motyw=ciemny]{--ac:#ee7560;--on:#3a0508;--za:#4e2321;--bg:#1a1615;--pn:#24201e;--tx:#f4eeec;--mu:#c8bbb7;--ln:#483d3a;--sl:#332c2a;--hv:#392f2d;--er:#ffaca6;--ko:#9b8a85;--tlo:#151211;--rab:#473a37;--woda:#381f1d;--woda2:#84362e;--sel:#ee75601c;--slup:#6a353199}
+html[data-uk=a]:not([data-waski]) #pas::after,html:is([data-uk=a],[data-uk=k]):not([data-waski]) #slowa::after{background:#a06a48}
