@@ -108,7 +108,7 @@
 
   CC.przygotuj = () => {
     const wroc = () => { const e = $('stol').children[ak]; (il() && e ? e : $('witajB')).focus({ preventScroll: true }); };
-    R = CC.rama({ id: 'cappypdf', nazwa: 'CappyPDF', roz: '.pdf', akcept: '.pdf,application/pdf', biuro: ['Adobe Acrobat', 'LibreOffice Draw', 'Adobe Acrobat'], podpowiedz: 'np. obróć, połącz, podziel|e.g. rotate, merge, split', glowny: 'scena', bezAutozapisu: true,
+    R = CC.rama({ wzor: () => CC.probka(), id: 'cappypdf', nazwa: 'CappyPDF', roz: '.pdf', akcept: '.pdf,application/pdf', biuro: ['Adobe Acrobat', 'LibreOffice Draw', 'Adobe Acrobat'], podpowiedz: 'np. obróć, połącz, podziel|e.g. rotate, merge, split', glowny: 'scena', bezAutozapisu: true,
       srodek: `<div id="scena" class="obszar"><div id="witaj"><img src="${document.querySelector('link[rel=icon]').getAttribute('href')}" alt="" width="120" height="120"><h2></h2><p></p><button type="button" class="p gl" id="witajB"></button><button type="button" class="p txt" id="witajP"></button><small></small></div><div id="stol" role="listbox" aria-multiselectable="true" hidden></div></div><aside id="panel" class="obszar" hidden></aside><div id="duszek" aria-hidden="true" hidden></div><div id="praca" role="status" hidden></div>`,
       dol: '<span id="ileS"></span><button type="button" id="jakosc" class="p"></button><span class="luz"></span><label id="wielk"><span class="sr"></span><input id="wys" type="range" min="90" max="420" step="30"></label>',
       GR: {}, GN: {}, kontekst: () => !il() ? 'otworz: przyklady:' : wyb().length ? 'podglad: powiel przytnij wczesniej dalej przenies | zapiszz:' : 'wszystko: zakres nry: znak: sprawdz', wykonaj: () => { }, wroc, zrzut: () => JSON.stringify(Z), przywroc: s => { Z = JSON.parse(s); }, nowy: () => { Z = nowyZ(); PL.clear(); IK.clear(); OP.clear(); }, poOtwarciu: () => { sel = new Set(); ak = kotw = 0; $('scena').scrollTop = 0; }, rysuj: () => rysuj(),
@@ -121,7 +121,7 @@
     });
     R.wroc0 = wroc; $('stol').tabIndex = -1; $('witajB').onclick = () => RUN.dodaj(); $('witajP').onclick = () => CC.probka(); $('jakosc').onclick = () => RUN.sprawdz(); wys = Math.max(90, Math.min(420, +R.ls.g('wys') || (innerWidth < 620 ? 120 : 210))); $('wys').value = wys; $('wys').oninput = () => { wys = +$('wys').value; R.ls.s('wys', wys); rysuj(); };
     IO = new IntersectionObserver(E => { for (const q of E) q.isIntersecting ? widac.add(q.target) : widac.delete(q.target); kolej(); }, { root: $('scena'), rootMargin: '300px' }); myszy();
-    CC.probka = async () => { const b = await probka(), f = new File([b], t('Wycieczka.pdf', 'Trip.pdf'), { type: 'application/pdf' }), q = await czytaj(f); const F = q.st[0].f; PL = new Map([[F, PL.get(F)]]); Z = nowyZ(); Z.st = q.st; Z.dane = { ty: q.d.dane.ty || '', au: '' }; R.poOtwarciu(t('Wycieczka', 'Trip')); R.czystyDysk(); naEl(0, !$('okno').open); };
+    CC.przyklady = [{ id: 'example', n: 'Przykład|Example' }]; CC.probka = async () => { const b = await probka(), f = new File([b], t('Wycieczka.pdf', 'Trip.pdf'), { type: 'application/pdf' }), q = await czytaj(f); const F = q.st[0].f; PL = new Map([[F, PL.get(F)]]); Z = nowyZ(); Z.st = q.st; Z.dane = { ty: q.d.dane.ty || '', au: '' }; R.poOtwarciu(t('Wycieczka', 'Trip')); R.czystyDysk(); naEl(0, !$('okno').open); };
     CC.ap = { get Z() { return Z; }, get sel() { return wyb(); }, get ak() { return ak; }, get PL() { return PL; }, R, RUN, dodaj, zloz, zazn, naEl, cicho: async () => { while (idzie || praca) await new Promise(r => setTimeout(r, 20)); } }; R.start();
   };
 })(window);
