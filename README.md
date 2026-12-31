@@ -52,3 +52,9 @@ Pliki `js/ikony.js`, `js/uklady.js`, `js/rama.js` i `css/uklady.css`, `css/rama.
 Merge, split, rotate and arrange PDF pages in your browser, offline and with no account. Files never leave your computer. Pages are copied as they are, so text stays text and pictures keep their quality. Encrypted files are not supported, and cropping only hides content.
 
 © 2026 CappySoft.pl · Licencja MIT
+
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyPDF/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
